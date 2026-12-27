@@ -1,0 +1,15 @@
+services:
+  web:
+    build: .
+    image: virtualtabletop:latest
+    container_name: vtt
+    ports:
+      - "8272:8272"
+    environment:
+      EXTERNALURL: "http://localhost:8272"
+    volumes:
+      - vtt_save:/app/save
+    restart: unless-stopped
+
+volumes:
+  vtt_save:
