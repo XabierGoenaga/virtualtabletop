@@ -1,3 +1,4 @@
+name: vtt
 services:
   web:
     build: .
