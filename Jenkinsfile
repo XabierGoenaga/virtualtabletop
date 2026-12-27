@@ -41,6 +41,12 @@ pipeline {
                 sh 'kubectl get pods -o wide'
             }
         }
+        stage('Resumen') {
+            steps {
+                echo 'Esta etapa la he añadido cambiando solo el Jenkinsfile en GitHub'
+                sh 'kubectl get deployment vtt'
+            }
+        }
     }
 
     post {
